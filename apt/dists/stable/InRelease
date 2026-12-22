@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 02:07:01 +0000
+Description: AetherOS shell and application packages
+Label: AetherOS
+Origin: AetherOS
+Suite: stable
+MD5Sum:
+ 991cd7488b7107c906a8fae39d6fd7f8              199 Release
+ f1b86bfc3c9e46a93918b830fe95c300            50925 main/binary-amd64/Packages
+ 00be788737cf2169bac3bef759d3a757            10724 main/binary-amd64/Packages.gz
+ f1b86bfc3c9e46a93918b830fe95c300            50925 main/binary-arm64/Packages
+ 00be788737cf2169bac3bef759d3a757            10724 main/binary-arm64/Packages.gz
+SHA1:
+ 866fffcbdd6a3db21b9a81d2696df230e8935d99              199 Release
+ e33c4b3ee44850d249cb9bfdc23e1999d5bfdfa9            50925 main/binary-amd64/Packages
+ 0ca1ccedaf6de4924f2f12072a6127f398ec0ee1            10724 main/binary-amd64/Packages.gz
+ e33c4b3ee44850d249cb9bfdc23e1999d5bfdfa9            50925 main/binary-arm64/Packages
+ 0ca1ccedaf6de4924f2f12072a6127f398ec0ee1            10724 main/binary-arm64/Packages.gz
+SHA256:
+ 60ed6aad75770f431ada4dad0c28e8a66270720e4e917c22c81529e329f053b7              199 Release
+ 6eabbedd0352356f3aeaca9a1e39a84b8c22efbc1f94acf0e262334bb2804f07            50925 main/binary-amd64/Packages
+ d32f742c6c5d42a492fd01428519e681051dc2970d9516c1f4a4c9a9bdc5eeb5            10724 main/binary-amd64/Packages.gz
+ 6eabbedd0352356f3aeaca9a1e39a84b8c22efbc1f94acf0e262334bb2804f07            50925 main/binary-arm64/Packages
+ d32f742c6c5d42a492fd01428519e681051dc2970d9516c1f4a4c9a9bdc5eeb5            10724 main/binary-arm64/Packages.gz
+SHA512:
+ 279c47e3265d54ec25e70f81899a127fe7de53d45afa0c6b69ab711427b5481f0a523f015d6c3867d4c18165780eadc27b72f773110fb5fe70a78f7c851cf208              199 Release
+ ea7f3f6525b6fdd5b80fd3dde7eadfa997f06e04be282a994c69042e8d71345a0c3776e638f930488ba260b1a18f7abcb45b05703b65bf629f62d37a41cffc2c            50925 main/binary-amd64/Packages
+ ce0d6a6701955d82a75e0e377d7c44df0773bf7eb4b265861e1bd82ee023a68b50ea7a85f31f0afcc73f48ed782a2365d673832ffc514c04c60df9b502263843            10724 main/binary-amd64/Packages.gz
+ ea7f3f6525b6fdd5b80fd3dde7eadfa997f06e04be282a994c69042e8d71345a0c3776e638f930488ba260b1a18f7abcb45b05703b65bf629f62d37a41cffc2c            50925 main/binary-arm64/Packages
+ ce0d6a6701955d82a75e0e377d7c44df0773bf7eb4b265861e1bd82ee023a68b50ea7a85f31f0afcc73f48ed782a2365d673832ffc514c04c60df9b502263843            10724 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEED7WnDivhMwiILl4zn+ycPySoFjcFAmsp20UACgkQn+ycPySo
+Fjf3Yg//dbrpujSnNvgHs0NEoeLlDPAByG9RTnJ2PEHUDJED4QYfi9vHMmgIfg76
+Itdo2K+Uua64auZBuhbXwpQuqsCZsafzKk0IEj2N0CMKGyfUTFD/s1AkhyyuMDo4
+GcFuTKXBOKG12L6t87qpyCfF49fRxYK6TXIfTaQrPk6kzYf80frSN01Tcnaq68t5
+dRzNlO+3UmqArw8t55p6Sh5u2UGDb86qTG+vZgmb/Cd3bjNNowTWhwLcwQNfjOz7
+Dya/OdH7JE5nYkUEZ0Y9s5ium5VUh9J4lecoSOQt7Nul7Xae7c/RiAEBcYlOoawL
+3ml2ZcgG6t6T2UApL8Xh6SI6pj+1g3Ban5QkL40r+tbn1KD+NbtobkLRJgHKKf07
+ubkJVhwbiA0Cj/jwAce4yLwLnwLIekL3MpIFnTP5pVyKXoe/EffEY5B9Q3GICErW
+q16y7kbuuTYzTHHI1KrEzgXCqtk+lQ0jweeVzkZsA5SXoug2AcmULaSUVp8dRByK
+AnlmU2C0orXMwdWaohn0HJuWAo4kMllwj/mcoSroO8wfBQqbElJen7Qm/iFhfSIl
+2zJ5XccNUaUpJ8EDYeaLKGlxMwPrraFoa36fv55z1Yausw/b66gJ+W28lZImMFm4
+OZ6NxTDKbMeGWOLJ6bvLYBFmqMASvsh6Xc2WcAWqVL6bLLjKlxo=
+=q4kv
+-----END PGP SIGNATURE-----

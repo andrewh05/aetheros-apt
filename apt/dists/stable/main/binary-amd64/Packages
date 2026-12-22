@@ -1,0 +1,980 @@
+Package: aether-shell
+Architecture: amd64
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 947
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261221.215910-1_amd64.deb
+Size: 517344
+MD5sum: 52f2c6997a8eca4687976478c36a0ad8
+SHA1: 61df3e6c1bc4c2bedec32a71e9b26c23aab6080f
+SHA256: 4f2222640b2489a2e52d0e2d8727820ad64c6facf2d5a27059a61799cd44651a
+SHA512: eef75c628823555f3a68c44a0998cfca7fa917ecf35d33ab9ed2b1982dd66ab85a5d9d86a077c37dca26eddbf3516a2b76f3ae836f4d999a49c95ba41ad3a433
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: arm64
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 961
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261221.215910-1_arm64.deb
+Size: 514884
+MD5sum: e27f536059536c2bc5a63d4d23f393da
+SHA1: c095ca420299ae3a05497d48f6e0a9203856d0d2
+SHA256: 22ed80c0e59bdb93bfdea04a221a0c483dec63131a1efc90dbdc8d2c4fd646ae
+SHA512: 8dff86a4db8a404a7ae5832edf29e039386f4c145629c4ffb63dbbf00c9341f7eaf21e0990d551d0c4774cc2d6aece19da9166e1b296cad231d8688a1835cc98
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: amd64
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 947
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261222.010933-1_amd64.deb
+Size: 517352
+MD5sum: 6d184a38210ad0be74fca19b7e6d9967
+SHA1: 14da71d0d4385ae0100b44bb1f06534284a9d708
+SHA256: 7dc85756d96da73c4e1cf058e1e927e7a223ed4a4ec886ea633ffc6fe98f8bb8
+SHA512: e1741a03cb015504f89e3aeeabe6dffce2c9b510870afb8d9c344a4e17b670fcde60301e8be1b0f4cd48499d44c038f0b9acaa48b990c29c9c2b22df297a2931
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: arm64
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 961
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261222.010933-1_arm64.deb
+Size: 514892
+MD5sum: b31a4c0eed6855f1e2b73ec1d5e494a0
+SHA1: 0a01543f53e0f87eba4ba631a67973ff71b57682
+SHA256: b8d7f2125e425311de2f65e06cd4f2a89004f8e1ffdb36bc6f7edc71b7283649
+SHA512: 7dc60adc172a11a73690adbf397131b5a7c39036d9c37770546153f56c340954fe6ab4fd24593a64f02f6de145f0fc9810628fe5849f0f47fe8e745273c926ed
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: amd64
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 947
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261222.011346-1_amd64.deb
+Size: 517348
+MD5sum: 2eca881d96689d0f60bd250c132748d0
+SHA1: 4c6e208bc38deec1c36e97811e5d721317b899dd
+SHA256: 777255334b82bf9c4522cbb0d1a4215a4c173ac4fc560bf4ed6f57bd6dc65cab
+SHA512: 7e6b7f46f9447c4f3312e9d46cbd557187ae8d39fca254b36f6f7993a9f6bb395e07ef41b2aa5aa7252689a28528165198903293136117d29b8aa3a29fc3529b
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: arm64
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 961
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261222.011346-1_arm64.deb
+Size: 514888
+MD5sum: b032de2afaf59e75b18d8550cb273c42
+SHA1: 803bb3e0970e6732014c4ecb9a9da7cea79fb6b3
+SHA256: 849c9c160e97996ab177547d2c658241298802220c895e5fe5318c0a96f8a08a
+SHA512: d21c49ab68320c0ba7e7dc65895656dc2097fbf3743aa0490434aa66c1c15bb86f52758c1b3aa57e9eca46c5a38e5e1a2e66353ff40df92ce659000a93ac738a
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: amd64
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 947
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261222.012436-1_amd64.deb
+Size: 517348
+MD5sum: 0bf55bc69cef50bdc54d844cb8848188
+SHA1: 430b0beaac0791bc97326afaa4fbadf5b47e379d
+SHA256: 221c798abdcd78f0225cef45b74803296728c48dd12e55eba8d5652ab44cdf10
+SHA512: 09f269ac3aa5199f58d17fe2bdc5757983a8e4a4abd8961df245895c19aaf3abfa8e18f453378b1747985f101fe87787fa5c1213d4b9953824f376887451a6d5
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: arm64
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 961
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261222.012436-1_arm64.deb
+Size: 514888
+MD5sum: fb4344d891cb43bcd16e78216962797c
+SHA1: adbeac17fe9f9327b7cd91dded96b9daf8658af7
+SHA256: 1bdcb97ebaf83061ef3c28582ee6b1c440be96e5795ae61c52e165d581161ecb
+SHA512: 60e050b3879f5e1ebafbf0dddf2d7b96caf3e36dac395a5f1d738305c04c5f39a68b50ab8bc5eb39e21acb68584fca56b389839afdb9d9dcac4c815d68486c73
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: amd64
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 947
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261222.020318-1_amd64.deb
+Size: 517348
+MD5sum: 7f9ed9b443b292d43cecafa6d9b8840c
+SHA1: 7d59309d880e19bbb6591826f9005b0c8035b806
+SHA256: 7c43c323edd51b53b53bae15e41b1a18b4cef8d93bba110686002ee2e469798b
+SHA512: 908c802cc362b9d9dd670a0bd1f80f93d7411a5c1869361bdfef04f28dd6cd01307d1968228fe42ed521325c2c0b4fe0d3b0cc35ec7f96d47803b47f0c40a184
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-shell
+Architecture: arm64
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 961
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.44.0), libgtk-4-1 (>= 4.14), libgtk4-layer-shell0 (>= 1.0.2), aetheros-apps
+Filename: pool/main/aether-shell_0.1.0+20261222.020318-1_arm64.deb
+Size: 514888
+MD5sum: c4490ad18f8e660f4a69e34bd05c4aa7
+SHA1: a154c153d20d6dcd311994dcaef62ef94b38037c
+SHA256: ff6acfd181d080595bc5a5c05764655cfa5820d429743a64b6ca14e5de33f466
+SHA512: 8460f16f966f0237d3e9a274fdb283f657cb115174f759eada25ed301285ad0aeb89863238da0cd8d706f7e38f3683c0bd165309c5fbf371d936380ad09e94c5
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS GTK desktop shell
+ The GTK4 shell and Lavender Glass themes for the AetherOS desktop.
+
+Package: aether-web-shell
+Architecture: amd64
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1078
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261221.215910-1_amd64.deb
+Size: 423128
+MD5sum: f65ec946de685a8fceab24bf46840484
+SHA1: cc9c7346ae507e4d7d069b59dd53dcaace647020
+SHA256: 6ea9973b944ddbcae11ee49c6abe964ff454f2aa9e5315a7bda1d2585cb1d91f
+SHA512: bd47761975eebcc27ec2284a4e953bf553cfc2049717018b8bcf6761bf2768f6d585f2e38f65b600d84b16547f02304b69dcbaa0f89a2a83551f99a08b39cc63
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: arm64
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1111
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261221.215910-1_arm64.deb
+Size: 420504
+MD5sum: c6992cb657800219ab453353894c5637
+SHA1: 2ccf90a4984b589a4b4a12381645e2efab4d2b8e
+SHA256: d21112fafd354daacfa2fa14358ea08d81bf025f5af6dbb1f699ab026d874a76
+SHA512: 1fc66f4d5b87e46bba7f232417710933ea1a38c1dfc04c0ca1e085e2be5ceee62e01e3fbb50f766cb5ee6a679b11ffe1881f3bafb8e22408865559ff0d52fd24
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: amd64
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1140
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261222.010933-1_amd64.deb
+Size: 432428
+MD5sum: 3bd3730b4bc0bca8b38dd25221ce98ae
+SHA1: 834750f5750d6b9ddadf3058ac934baaf03775b0
+SHA256: a191c95a495ecfffbd8c4bf2e1534f172a7e1a117c5e88e7b8ddf78820ba73eb
+SHA512: eb436c1f36a550a29a27ee0c0b011c9f31a374f402accfc26cd4c5f9dbb311228b52d767386b5d71ca0b083301eaf0178e4c48e982eef4de203981887b995406
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: arm64
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1169
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261222.010933-1_arm64.deb
+Size: 429564
+MD5sum: ee485dd41c7d6231c8901f549fd3222f
+SHA1: 567c4aa34da7c9a6b6efc36cc8e3dc40fef85897
+SHA256: 82e3046ff27de2defdf658caf3a618d86168062a844f64e271674dfe48088bea
+SHA512: b13e1bd85aa55c8089481f49918c2958130e364487aada8fa579c52de66f5863638230e91628ad2ae09752547033b0c2369eb634f049f6a63d7f952b168dbd18
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: amd64
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1144
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261222.011346-1_amd64.deb
+Size: 432844
+MD5sum: 6561013439c6487d07be320a6f7f495c
+SHA1: e521b1c1320735d168f254a43cd3e80d363613f7
+SHA256: e5f731d08fa161dba9b0f2e9ec06eda6468276e7a77a3db618e39deb879853f9
+SHA512: db3634ac6d98523caee76621ea0ecfaf74eec31b18742d741b13783801033f54c4beb45085e8141a7b2403c440afeef0eae2f4f44e700219e403c933c7e0716c
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: arm64
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1173
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261222.011346-1_arm64.deb
+Size: 429972
+MD5sum: d1461919d2de05dd4b4737f2d3f3a837
+SHA1: 88cfec6501e8b84d6b10ce0e0fb14da004b29039
+SHA256: 064b32e9378457deb01539dbc31442dbf6352a67bb3c1a9d6b0d24d198f4af15
+SHA512: 338b04938deca8ab1846a243096f2923c2bb1a97a297f5ce39dacad47abd33745fe5a873b0bf4c5199ef4e9c16f6ed98459b7d73e755113363071b1d9f6ea824
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: amd64
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1153
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261222.012436-1_amd64.deb
+Size: 434496
+MD5sum: 99b81ec25e81195f6421a19a744289d9
+SHA1: 085769cfee02968cd021198fa376c5015dc41bad
+SHA256: 8bbcad9f311fc454d6cabc116789d19f63d523402d4474afe2565826880ba029
+SHA512: 57f1f8f663db8df782781a48eb867cbe1532c480fc4a0eafae8fe218939c837b6b0752b458c08d4eb1a0ddfb8c79309ea15d55144caede5f6a870a098a0f9cdf
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: arm64
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1182
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261222.012436-1_arm64.deb
+Size: 431668
+MD5sum: 0ab5b04a60496bf6cc6f0b3ba942cfcf
+SHA1: d5412ba0489dc43edef29f7ccc8718c0dac9f06c
+SHA256: cdb66a42e0fa7dbcd4d60f4207bcb77680e347f2fd439a9bf22f144901072ffc
+SHA512: d32791cb3dd0f6885ee06e1cabee5737ba2702b3f857782f3798101082065d1a03ef956309ea36639b7183f95638287cd8d6614c9b3a501d468f027718696356
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: amd64
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1200
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261222.020318-1_amd64.deb
+Size: 443764
+MD5sum: 2fc0cf3517ea72fb1289d2bd1d546568
+SHA1: 484adfc1ee5c657309eeb62fd2f4796d1e20584f
+SHA256: be98ccf0e7dbe9432cb02c2ba7fe20890e55816850f3ecd450530d4f5936cc37
+SHA512: a3078dc005f8c0482ace080b1805c0846de4237206eb9a954f5c74a62ee398d650f81b3e4de607b66dd2026b1158f72901c4d35be317384688f86c218bec4142
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-web-shell
+Architecture: arm64
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1225
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.14), libjavascriptcoregtk-6.0-1, libwebkitgtk-6.0-4 (>= 2.39.90), bluez, brightnessctl, foot, network-manager, wireplumber
+Filename: pool/main/aether-web-shell_0.1.0+20261222.020318-1_arm64.deb
+Size: 440828
+MD5sum: 7a39b10424281e3cbc075ff5a14891ab
+SHA1: f1c71fbdf4fa5113e6378cbd48faa50d92fd9f43
+SHA256: 5e777e7efefc37d62c9a9ed6d3100d8a594ce0b66dd00bbd22062cf5d18ef58c
+SHA512: 75949fcd73023177f83750c8d22e94ac2f427fc0dc4afebf00eb5f0030bf1f24b69aecb51016c1b671b4f1823bd7a037267177f62926b5af28270a18ac1f8ade
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS HTML desktop
+ The new AetherOS desktop design and its apps, shown with WebKitGTK.
+
+Package: aether-wm
+Architecture: amd64
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3236
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpciaccess0, libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261221.215910-1_amd64.deb
+Size: 987688
+MD5sum: 0072e51ad3dacdcb7754bac5056bc2c0
+SHA1: 790f042b0e08c45ddc0b7fb3682bd03d137c2b73
+SHA256: 38ecf3f7b60713a557a2710f3bb59dcb6037789fa0923c252074ef344f3bcb1a
+SHA512: 120ef2c5c5a3944adc1a093b4f93bcb2f89d8076aadb02d78f8c3294e975d92d000025026eaae395370e5ea15b742ae6ca5aff7cd863a2daefb68331c47c7f8b
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: arm64
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3509
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261221.215910-1_arm64.deb
+Size: 811036
+MD5sum: bd83ce29fe3350165963073c6ea88d8d
+SHA1: 55233ca4976d3ec6f1e69c11440aebd8613b8e84
+SHA256: 95782d1205e682ade23f7d6b4bd00dc2c9be4198794249ec6f8299bf34eee5ce
+SHA512: 05119ef8872d7c5a622167742f7a5464412866980cee56e7fdba58f4769e73436390cc609b9f18eb041a9f77b7dd77d98b52b30ab0ce7323f476e0dea0bfaedb
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: amd64
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3236
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpciaccess0, libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261222.010933-1_amd64.deb
+Size: 987688
+MD5sum: db0ad7b18487c514344e62bd4b4a69c2
+SHA1: 97e0c6c3b3f49db915443ea2c35aced7241ab9f7
+SHA256: 3974dff91483c443d3e930d851af92b772483cbdbffc16e978a578d9b90a004c
+SHA512: 6aa87822c31d194c87b1a2924b226d258f9302f5e6f37163d0460ef6264be68c2b87bca3db6c88d22100f2d8782643a8ebdd38611722255692902aa56291249e
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: arm64
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3509
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261222.010933-1_arm64.deb
+Size: 811040
+MD5sum: 97dc2a3e753b0a07f21bdbaf5f967b75
+SHA1: c74b5fdde8b15d9a80820504028f30566d64535c
+SHA256: 27e493eb0bbcc92d20411a0abfc69b5bdb4a054bb0b2dccc644fcab7dd9f0ada
+SHA512: eb44c9141774168a06665ec9f9e188b5a4a46fc65d5e812bf472adc74e344c2a2f787618e967f5a9f39d207b8af46f0b7325d3049edd24f8371a2b6b01046dad
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: amd64
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3236
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpciaccess0, libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261222.011346-1_amd64.deb
+Size: 987688
+MD5sum: 71af916f94d7e57ac5b55d3fbce69076
+SHA1: 9a32ab818f74e53e307cc66e4086b4e70590bd25
+SHA256: a7324e0eee2c690817ea021cc2e660bf735e1a651dbdda4a79b3ac525bd5f342
+SHA512: 6c66db368aadb894b681672ff9064c17978f6191e9d4f402528d741b22f1a66efcb973cffe271c81f3d0ec20a7de7fecf183ea8d676a3b6deeae9b69c8c14235
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: arm64
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3509
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261222.011346-1_arm64.deb
+Size: 811040
+MD5sum: 0f00d827942b2b9f85414a288d8b1a50
+SHA1: 391562887ffd8cac40b096b890a39e9062ba7680
+SHA256: 2f39a0b1211572ab41f164749497a703cde42b6f824d18be2870ca363648b9e7
+SHA512: bf6ac07baa0ffe69375a558b74052077c4a20e1de0af74e9c79bd2073a35d8242ce13dea319793944c0c1bd7e9c25b587ac013d2e112218bbe75ecbf1af24ed2
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: amd64
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3236
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpciaccess0, libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261222.012436-1_amd64.deb
+Size: 987692
+MD5sum: 1b542ab05fd98ff5b19612b901c743ea
+SHA1: 347ad5624b1835a446034eff9445cb6b9397c0fe
+SHA256: e17fb591032728eed03449af0b4a3ad3b78f40b2aa0473e8b9847623ad2b88ff
+SHA512: 05a9b1856fafceed8543ba321dd14369f14a4890d9ba460c5796bc200a6c1b6518f4c0db3fdc31e8f7e09ef3209ddb28c672a47eea9c0351824bb91d1c367d81
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: arm64
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3509
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261222.012436-1_arm64.deb
+Size: 811040
+MD5sum: 1c22882f0adac7deeed6a5ae4d23576a
+SHA1: 635a731b61b482114a4a9570aaece28f6ffa2c86
+SHA256: e9c62ceb5dad2e0d07d59c1c8bb3ae47aaf89e999f22996a15df77e7fd021bf8
+SHA512: 06ab9eb9c39a08f929bb537f24205df055b5d0ff69e225a4eea8cab02916e4bf797891a3e5b596dad2c851d539ed54027774f8f081acb4e7669db7fd318dcfb2
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: amd64
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3236
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpciaccess0, libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261222.020318-1_amd64.deb
+Size: 987680
+MD5sum: 43f5ecae4f32100c17f1b40c19bea75b
+SHA1: 7cd69c48804bab1623f2a3d923b5d0226309d191
+SHA256: d9968974b6aedc074b5da684ba156d5942d04d7e7638a98fe838b527fd65d43b
+SHA512: f3753afbeec13b899fd0e4185bf3608f7df24cb15b1ba42f1092864af39f162e278a7569e9bca88c709099d5dd8f4278a7923e2e33a02d53cefd04847b3164e7
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aether-wm
+Architecture: arm64
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 3509
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libffi8 (>= 3.4), libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.22.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/main/aether-wm_0.1.0+20261222.020318-1_arm64.deb
+Size: 811036
+MD5sum: 768d7471bb899f96667f7337470dd9c6
+SHA1: 62f7db46e583ff38aef26c1c112baffbedb0bb75
+SHA256: 60685e95fc800e9c97ec07091a2a334c81168e899c9d9399ecc2b9fddb9e6dfe
+SHA512: 9b7183c16eda9014991f7b6b96cdf1ff4c94db41d7efa3a934fa91086078dd87db2d75cc120279f5c3e38829b2e13500ee7171f2284161bb17a054f3024492a3
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS Wayland compositor
+ A Wayland compositor based on wlroots and SceneFX, built for the AetherOS
+ desktop.
+
+Package: aetheros-apps
+Architecture: amd64
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 205
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261221.215910-1_amd64.deb
+Size: 36596
+MD5sum: 22837ec7259a9e0a41d0b285e0bfb19b
+SHA1: 7ec81b29ae5b37cbc7bc89fd205810fa4d751c54
+SHA256: 523c1e26d7777afbde1b6f66b91a33b96fada242d93c60f0086be2a21694d2b0
+SHA512: 438e5bc438d579010ff96ad09b20a383c3cc1b9afa86570fd418a718cc7a936e9f261a32f7f94f2163b87885fb70d293c149b7c224ae115aa83aa39a0b3b1563
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: arm64
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 301
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261221.215910-1_arm64.deb
+Size: 36632
+MD5sum: cad3e7e9fd28c9d295b3a4cddd61eee4
+SHA1: 23e77312d2ef842f0193aae24ca318dcf3158243
+SHA256: f3539e5cd0c15b3825c41b1ec63d611e0040e4435a21afaeeccfa96f9e2d67da
+SHA512: 979a3337ef090bb5fa01d846bdaa1753167ffbc2eb173b0044681e242f3efc880635f2352d144e46b4efa6bf48b8e4fb2e45d5f85a2c64168f7afdfd11f01dcc
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: amd64
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 205
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261222.010933-1_amd64.deb
+Size: 36596
+MD5sum: ba3945073792cd945545ac50fc0b4e0d
+SHA1: 9a43f4f3a633068521488294af103798d280ba99
+SHA256: 2c13ce3159da3bb01c67fbfc534d3afcfd200dd054d36324cc87b45e2223398c
+SHA512: 0feb8da2275e4a4ebe89603f1bf2e8bff7aea40cd1d5ab709dcc192a236103459f3e3d090733206c1e720113c0d8370022176004ffe0164c9ce92269ffd17c5a
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: arm64
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 301
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261222.010933-1_arm64.deb
+Size: 36632
+MD5sum: 7dcc2f747323cc94bf88fcc8c376dc62
+SHA1: 247e2d72d997341a88051a73f0c21019f4705c97
+SHA256: bfee04f260a201586220ccb8f16726bab10ac36a68322baa0baaa8c32804fca5
+SHA512: 964433c0de7028bdda8e0181886fb6da73cc4b3e1c4240b48be75db60453f6434252e483f3f082fc40d427690d4b7bca5f335b0b370a59333fd6ade630c72288
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: amd64
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 205
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261222.011346-1_amd64.deb
+Size: 36596
+MD5sum: 0c5647a33d07c389717019e1dab6216b
+SHA1: 99839e3f74f7f5323abb2114e853e2cd202e19e2
+SHA256: c969d93cd0e3a6b831f4389c4a70cc10d9a3f782cd65407e84c49b1b1ebaeec0
+SHA512: caeb8274b9168c4853ffea462853918bca3a2dae7c94dcce8d71b90c7331d1cb7f974021a113abf2b11219b723a808a3ce337b2948d6fc219abf6ea59803e47a
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: arm64
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 301
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261222.011346-1_arm64.deb
+Size: 36632
+MD5sum: 012faf0ddd7d82a8474186a49a1d66e5
+SHA1: fbbd0222fd863682993808d1e17a56da68ab25a2
+SHA256: 796b1e49f4a3371e0f8fb577bb6961b5affea926c1a4e4b9e6296f032ec9a5ef
+SHA512: 01f81552a0232767c6261c7dfdb90e093c905703a7a3216a869845644c173659d837d7ef5477df339dc664f2985dd653ebbc3696803382a6aa632014f364b7c7
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: amd64
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 205
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261222.012436-1_amd64.deb
+Size: 36596
+MD5sum: 8ca6c5675bed13ae4fe125b1bf8804d2
+SHA1: f232fd5965d808d4010733db7e8581f0451a8dcc
+SHA256: 51a7f05e1c0533c7c8838ef8b32acabc6a9fd8f1bb868f48baeb7592f70b869a
+SHA512: 56eae293e76862caf2c3a8bce0db3fa24e0dec9fb115aed2f25750dd1cecaa490efe954276d9d7384477e816fe1936bb9b2c64c868281b310a2a09fc1afc77a4
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: arm64
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 301
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261222.012436-1_arm64.deb
+Size: 36628
+MD5sum: c7063be2134af2fc04adc75261b5d53a
+SHA1: f58336950049779c0c33ba7eb4cac87ee803dedc
+SHA256: bbdca2093bae24f16ea0f902fcf097342f26f058b16d050f961c184d1457f7f7
+SHA512: c6b54b6c1a43a591758b31697508cd6c9290d5cf90970c91810969bc0755c112ccc867a1cde1595e7dbc2605b3847f248d32aae62d9dea6632ea5ea767685277
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: amd64
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 205
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261222.020318-1_amd64.deb
+Size: 36596
+MD5sum: 5e096c363c78bcd97606764286d0a70a
+SHA1: 9662325779c36fb56f8028d2167e8b1c274f1b64
+SHA256: 896decfd04b9fa25c96c24babd769cc2bd090619db7aa01dc54e7f14fcdd33b2
+SHA512: ba870199dc820f51b8388e0cf6f2979c1cdd2428c4fefdc53bf2cdb7bc1f159d4c5620ec09626839c4b3d9deedeb28b83ffc1d6daa2e54707de350cffdc33545
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-apps
+Architecture: arm64
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 301
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.40.0), libgtk-4-1 (>= 4.14), aetheros-archive-keyring, flatpak, fwupd, pkexec, python3, python3-gi, gir1.2-gtk-4.0, pciutils, systemd, gsettings-desktop-schemas, grim, slurp, swappy, imagemagick, wl-clipboard
+Filename: pool/main/aetheros-apps_0.1.0+20261222.020318-1_arm64.deb
+Size: 36628
+MD5sum: c61f229ee0d6e9030c97403830ba6326
+SHA1: 41356351fb7c865eef6aac47651ef8f176ce973c
+SHA256: 0cb4c6de932c4c57965a175bb95dc7cb67c1182e9a695ef4927dcbdcab3a79ab
+SHA512: b702b23dacb40b3aa79faa8c75d5c45a235dc7c81f246feff3a71edb4800a3eaedaae0763e51c52754b271d07b9fc86f38f5933bc0336bcbef2266b971c8f37d
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS desktop applications and tools
+ Settings, Software Center, update and driver helpers, accessibility tools,
+ screenshots, and system information utilities for AetherOS.
+
+Package: aetheros-archive-keyring
+Architecture: all
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 16
+Depends: apt
+Filename: pool/main/aetheros-archive-keyring_0.1.0+20261221.215910-1_all.deb
+Size: 3432
+MD5sum: c7c90a8076827ef2b722c8bfca0d3bc2
+SHA1: 4ba0f8f90e3928c0b04cee001361ad432c478485
+SHA256: ae9550440e99b11c8cf63f6a75b06f5857a82a4925df4208c35c811e856d2e97
+SHA512: 0baa3d86d30e43ce411ef67645703e7c429ee4dab96a0dc2e6140aac149c9ab3ff101d0d43ba0e8445fd91e2a640d669a2db17d768061fd4abc81a9f354f5f9b
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS APT archive signing key
+ Public archive key and source configuration for the AetherOS stable package
+ repository.
+
+Package: aetheros-archive-keyring
+Architecture: all
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 16
+Depends: apt
+Filename: pool/main/aetheros-archive-keyring_0.1.0+20261222.010933-1_all.deb
+Size: 3432
+MD5sum: 3def311bf215e62a9d91e235a92a44d0
+SHA1: 73d704981472d56213716297d85c266c1425c1dc
+SHA256: 34ad45b8a006fcdd54bd77b0b3f7796bdf118d104bcca58107c762648d8b0634
+SHA512: 1874c77f645245c126c73ed7253fcd190296e066340c72538a3b7a4f771d5e551851c99998361019bc9eae6fdefa8781b8a367405833d4882d820b037ed7d728
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS APT archive signing key
+ Public archive key and source configuration for the AetherOS stable package
+ repository.
+
+Package: aetheros-archive-keyring
+Architecture: all
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 16
+Depends: apt
+Filename: pool/main/aetheros-archive-keyring_0.1.0+20261222.011346-1_all.deb
+Size: 3432
+MD5sum: e927725738a4c50d8c17cefd219935ca
+SHA1: 497078189e12a5c878d6c7c7c32d310b0509461d
+SHA256: a91b636a3ae3b36dc9a3ab8b1842aacefc9ce7d1da6d7f4800c804cdb261c47f
+SHA512: 06c4eed0b73f88edc003b9df5ef3cbeef7b2322685e7231310567e76c12820a9b5e4c7f9deb31b95e511bc2ec3c5e237d13d53113ad6893b94eb0090176bf458
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS APT archive signing key
+ Public archive key and source configuration for the AetherOS stable package
+ repository.
+
+Package: aetheros-archive-keyring
+Architecture: all
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 16
+Depends: apt
+Filename: pool/main/aetheros-archive-keyring_0.1.0+20261222.012436-1_all.deb
+Size: 3436
+MD5sum: 79973c9a6f6d298ea2ade8629ffefac3
+SHA1: 2a045135ca5098b05feb9d4fc6a9d2913609d041
+SHA256: da46ed0a2599eb78ea9c90420d9280ef52e7200b04825bdf2909400c7af27a20
+SHA512: 13fd079dcaeca4dc7575a3df3c2be3576dbd5628ace67070f3d000444aa2e8b9cc8e7154625b8efd5bcee86e452f0d8afae10b55a6a43b580716c4856be7e254
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS APT archive signing key
+ Public archive key and source configuration for the AetherOS stable package
+ repository.
+
+Package: aetheros-archive-keyring
+Architecture: all
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 16
+Depends: apt
+Filename: pool/main/aetheros-archive-keyring_0.1.0+20261222.020318-1_all.deb
+Size: 3428
+MD5sum: 85b5c3c1c2a9574d4212569f685c2c8c
+SHA1: 3fb240b1322380517dabaca1e4378ba4c861b179
+SHA256: 3cad2716fc11515727a237dc781fe607b7ed7026f2bdeb62f8d0b4d0c3ed92ee
+SHA512: 7a15889146c94bd200d8ec726a1c1644e5fd798de53b54dc0536a5caec84ef827e7498b170dd3e8225aab4acce15a8bc63f1083b00cac8b022545a802294940c
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS APT archive signing key
+ Public archive key and source configuration for the AetherOS stable package
+ repository.
+
+Package: aetheros-session
+Architecture: all
+Version: 0.1.0+20261221.215910-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1756
+Depends: aether-shell, aether-web-shell, aether-wm, greetd, network-manager, pkexec, polkitd, python3, python3-gi, gir1.2-gtk-4.0, systemd-timesyncd
+Filename: pool/main/aetheros-session_0.1.0+20261221.215910-1_all.deb
+Size: 1377604
+MD5sum: 7cd0220eeecaafb88b14e38fa60034fa
+SHA1: 36f1586dd1e588ee6e06c3ff76fbec031d98108a
+SHA256: 9e0f0b4763a43106fbb6b47b91108448037c0b1e2f015478ac79bcda4e39cdf0
+SHA512: d739613d530e1688b89fd0fdfb28aa007e949bc0d20437d1ea6b0d77142a931049d3d582608ee51838edc3516fb84a1c79f6567bbef71fe501ee8d6470f49d78
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS login session, first-run setup and recovery tools
+ Starts the AetherOS desktop at login and provides the setup wizard, the repair
+ tools, the boot health checks and the AetherOS boot themes.
+
+Package: aetheros-session
+Architecture: all
+Version: 0.1.0+20261222.010933-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1756
+Depends: aether-shell, aether-web-shell, aether-wm, greetd, network-manager, pkexec, polkitd, python3, python3-gi, gir1.2-gtk-4.0, systemd-timesyncd
+Filename: pool/main/aetheros-session_0.1.0+20261222.010933-1_all.deb
+Size: 1377604
+MD5sum: 7bffbe6bed357098718e6694b5352c48
+SHA1: 41f61bf746b013321a02b52061ac5b758205685b
+SHA256: 750daee1a81a7333586fe33d724cd430a92bf119f4f405856c81a0a720823f80
+SHA512: 3bafc7c08930181e5ee9a3778aeeca8ef36ad05ac0fe562a351347481b6710a4590de3c0a5c1b2ca1d96f540f92164a18f176e6e1f84007e37603760e78e6828
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS login session, first-run setup and recovery tools
+ Starts the AetherOS desktop at login and provides the setup wizard, the repair
+ tools, the boot health checks and the AetherOS boot themes.
+
+Package: aetheros-session
+Architecture: all
+Version: 0.1.0+20261222.011346-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1756
+Depends: aether-shell, aether-web-shell, aether-wm, greetd, network-manager, pkexec, polkitd, python3, python3-gi, gir1.2-gtk-4.0, systemd-timesyncd
+Filename: pool/main/aetheros-session_0.1.0+20261222.011346-1_all.deb
+Size: 1377624
+MD5sum: 639b3511497169c8662016cee90080df
+SHA1: fefc09ca90346fb03021f13492d281e8b72c2a69
+SHA256: 150cf884d008f7c84db791a0b195ca86179c1a0a1c5182556d02ee7889d1768e
+SHA512: 73ce8376e562a292770709a13c3dc95ec6c540d546340dcc62f6745de9bbffc8bfd481a9993544fdf4d0fcb1faf665854f9de842f2d432a236cf66d284e5132a
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS login session, first-run setup and recovery tools
+ Starts the AetherOS desktop at login and provides the setup wizard, the repair
+ tools, the boot health checks and the AetherOS boot themes.
+
+Package: aetheros-session
+Architecture: all
+Version: 0.1.0+20261222.012436-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1756
+Depends: aether-shell, aether-web-shell, aether-wm, greetd, network-manager, pkexec, polkitd, python3, python3-gi, gir1.2-gtk-4.0, systemd-timesyncd
+Filename: pool/main/aetheros-session_0.1.0+20261222.012436-1_all.deb
+Size: 1377636
+MD5sum: 046b170a53ed2e42a32c0b639655de0f
+SHA1: 8601fe7998b7fe84d80279d4dd39c78223f21353
+SHA256: bbbba71b8e514b0168cf379060eb386df21f7be72256559fbd8acce1038dfa0a
+SHA512: 8b613f39bdc615f282afcd592c9c3b3aec8617ccbdf8317905158c910e12cf8b468275c0c5ea8f0ebbecd74eacce14670322e107a3a81d2f6c8ca84fa09c6e10
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS login session, first-run setup and recovery tools
+ Starts the AetherOS desktop at login and provides the setup wizard, the repair
+ tools, the boot health checks and the AetherOS boot themes.
+
+Package: aetheros-session
+Architecture: all
+Version: 0.1.0+20261222.020318-1
+Priority: optional
+Section: x11
+Source: aetheros-desktop
+Maintainer: AetherOS maintainers <88251285+andrewh05@users.noreply.github.com>
+Installed-Size: 1756
+Depends: aether-shell, aether-web-shell, aether-wm, greetd, network-manager, pkexec, polkitd, python3, python3-gi, gir1.2-gtk-4.0, systemd-timesyncd
+Filename: pool/main/aetheros-session_0.1.0+20261222.020318-1_all.deb
+Size: 1377616
+MD5sum: c05523a5a3a91326c7933b3b79481652
+SHA1: 42ac1c84019926305c8a06295f347b5cbd262851
+SHA256: e93214c317ede60b4904f1573d9fafd8ceddab736bce204332b66250e17e5835
+SHA512: 2fde1eba73cfa2df8d651ae7c4e6e2cabfddd161fff49f742828a68c9c595bbe72c339bbceb35db4c7a0cf57db7f8b61bef5e6e9dc44a8afb37749a6ed517a90
+Homepage: https://github.com/andrewh05/aetheros-coast
+Description: AetherOS login session, first-run setup and recovery tools
+ Starts the AetherOS desktop at login and provides the setup wizard, the repair
+ tools, the boot health checks and the AetherOS boot themes.
+
